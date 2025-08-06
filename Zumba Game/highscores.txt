@@ -1,0 +1,10 @@
+hums  250
+hs    114
+p     113
+s     90
+fv    56
+humna 33
+try   10
+tried 1
+
+ 
